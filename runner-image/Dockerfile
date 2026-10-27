@@ -1,6 +1,6 @@
 # Custom GitHub Actions runner image for Kubernetes Jobs + Kaniko
 # Base: official GitHub Actions runner
-FROM ghcr.io/actions/actions-runner:2.334.0@sha256:b6614fce332517f74d0a76e7c762fb08e4f2ff13dcf333183397c8a5725b6e8e
+FROM ghcr.io/actions/actions-runner:2.338.2@sha256:759a1d94a15b05941aba5196974ff43fe15b4cbba29b694b35cbc32a1166b232
 
 USER root
 
